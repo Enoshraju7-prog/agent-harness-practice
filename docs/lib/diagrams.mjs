@@ -180,3 +180,26 @@ export const knowledgeBase = () => svg(980, 420, [
   arrow(718, 100, 642, 95, 'question'), arrow(378, 185, 302, 300, 'search', { dy: 30 }),
   arrow(642, 120, 718, 215, 'draft edit → approval', { kind: 'warn', dy: 22, dx: 10 }),
 ].join(''), 'Company knowledge base architecture');
+
+// 9. Trust boundaries: who can reach what (and what never can).
+export const trust = () => svg(980, 410, [
+  box(20, 140, 150, 90, 'You', ['browser page', 'clicks · answers'], ''),
+  group(200, 20, 310, 320, 'Your server (trusted)', 'accent'),
+  box(220, 50, 270, 75, 'API key from .env', ['only ever lives here'], 'accent'),
+  box(220, 145, 270, 75, 'Tools = your code', ['scoped to one folder'], 'accent'),
+  box(220, 240, 270, 75, 'Rules', ['hooks · redaction · approvals'], 'accent'),
+  box(570, 40, 180, 95, 'Harness runtime', ['runs the loop', 'pauses · remembers'], 'warn'),
+  box(800, 40, 160, 95, 'LLM', ['sees: prompt, tools,', 'cleaned results'], 'muted'),
+  box(570, 255, 390, 75, 'Your files', ['test_downloads/ only'], ''),
+  arrow(170, 185, 218, 185, 'click', { dy: -8 }),
+  arrow(490, 75, 568, 75, 'start', { dy: -8 }),
+  arrow(750, 70, 798, 70, 'prompt', { dy: -8 }),
+  arrow(798, 108, 752, 108, 'asks', { dy: 20 }),
+  arrow(600, 137, 492, 180, 'run tool', { kind: 'warn', dy: 24, dx: 10 }),
+  arrow(492, 200, 640, 253, 'act', { kind: 'accent', dy: 16, dx: 12 }),
+  arrow(880, 137, 880, 253, '', { kind: 'danger' }),
+  note(872, 200, '✕ no direct access', 'danger', 'end'),
+  note(660, 165, '✕ the key is never sent to the LLM', 'danger', 'middle'),
+  note(20, 372, 'The LLM can only ask. Every path into your key or your files goes through your code first.', 'muted'),
+  note(20, 396, 'The browser gets events, never the key. Answers it sends are checked against a pending id.', 'muted'),
+].join(''), 'Trust boundaries: who can reach what');

@@ -14,7 +14,7 @@ const SITE = {
   tagline: 'Build an agent harness, step by step',
   repo: 'https://github.com/Enoshraju7-prog/agent-harness-practice',
 };
-const SECTIONS = ['Getting started', 'Build the harness', 'Walkthrough', 'Going further'];
+const SECTIONS = ['Getting started', 'Build the harness', 'Walkthrough', 'Going further', 'Takeaways'];
 
 const ICONS = {
   book: '<path d="M2 4.5A1.5 1.5 0 0 1 3.5 3H8v15H3.5A1.5 1.5 0 0 1 2 16.5zM18 4.5A1.5 1.5 0 0 0 16.5 3H12v15h4.5a1.5 1.5 0 0 0 1.5-1.5z"/><path d="M8 3c1 0 2 .7 2 2v13M12 3c-1 0-2 .7-2 2"/>',
@@ -31,6 +31,7 @@ const ICONS = {
   search: '<circle cx="9" cy="9" r="5.5"/><path d="m13 13 4 4"/>',
   rocket: '<path d="M11 3c3 0 6 3 6 6l-6 6-2-2-2-2zM7 11l-3 1-1 4 4-1 1-3M12 8h.01"/>',
   building: '<rect x="4" y="2" width="12" height="16" rx="1"/><path d="M8 6h1M11 6h1M8 9h1M11 9h1M8 12h1M11 12h1M9 18v-3h2v3"/>',
+  lightbulb: '<path d="M7 14h6M8 17h4M10 2a6 6 0 0 0-3.5 10.9V14h7v-1.1A6 6 0 0 0 10 2z"/>',
   home: '<path d="m3 9 7-6 7 6v8a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1z"/>',
   github: '<path d="M10 2a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.2 0-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.2 0 3.1-1.9 3.8-3.6 4 .3.3.5.8.5 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 10 2"/>',
 };
@@ -60,6 +61,7 @@ async function makeHelpers() {
       `<div class="callout ${kind}"><div class="callout-title">${title}</div><div>${html}</div></div>`,
     d: diagrams,
     icon,
+    snippetFile: name => readFile(join(ROOT, 'snippets', name), 'utf8'),
   };
 }
 

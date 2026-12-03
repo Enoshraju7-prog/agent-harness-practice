@@ -29,6 +29,7 @@ ${h.d.phases()}
 <tr><td><a href="/tool-calls">Tool calls &amp; redaction</a></td><td>One <code>read_file</code> traced from the model's request to what the model finally sees.</td></tr>
 <tr><td><a href="/state">.openworker-state</a></td><td>Where sessions, agent versions and memories live on disk.</td></tr>
 <tr><td><a href="/prompts">Prompt log</a></td><td>Every prompt used to build this, in order.</td></tr>
+<tr><td><a href="/takeaways"><strong>What I learned</strong></a></td><td>The whole project in plain words, plus a checklist for the next harness. Start here if you only read one page.</td></tr>
 <tr><td><a href="/tic-tac-toe">Tic-tac-toe</a> → <a href="/research-agent">Research</a> → <a href="/bigger-projects">Bigger projects</a></td><td>Where to go next, from a one-tool game to a company knowledge base.</td></tr>
 </table></div>
 

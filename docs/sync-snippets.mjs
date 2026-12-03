@@ -48,3 +48,7 @@ for (const [name, file, from, to, extra = 0] of EXCERPTS) {
   await writeFile(join(DOCS, 'snippets', name), `${header}\n${body}\n`);
   console.log(`${name.padEnd(26)} ${header}`);
 }
+
+// Whole files shown as pages.
+await writeFile(join(DOCS, 'snippets', 'learnings.md'), await readFile(join(APP, 'LEARNINGS.md'), 'utf8'));
+console.log('learnings.md               LEARNINGS.md (whole file)');

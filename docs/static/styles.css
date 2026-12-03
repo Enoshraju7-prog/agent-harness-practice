@@ -214,3 +214,11 @@ th { font-weight: 600; color: var(--ink); font-size: 13px; text-transform: upper
 }
 td code, .card code, figcaption code, .callout code { white-space: normal; overflow-wrap: anywhere; }
 .code.wrap pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.d-note.danger { fill: var(--danger); font-weight: 600; }
+ul.tasks { list-style: none; padding-left: 4px; }
+ul.tasks li { position: relative; padding-left: 26px; }
+.check { position: absolute; left: 0; top: 6px; width: 15px; height: 15px; border: 1.5px solid var(--muted); border-radius: 4px; }
+.check.on { background: var(--accent); border-color: var(--accent); }
+.article blockquote { margin: 0 0 16px; padding: 4px 16px; border-left: 3px solid var(--line); color: var(--muted); }
+.steps.md > li > strong:first-child { display: inline; }
+.d-line.danger { stroke-dasharray: 6 5; }
