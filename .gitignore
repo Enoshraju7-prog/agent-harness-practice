@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.openworker-state/
+# working copies: reset.sh recreates them from backup_*
+/test_downloads/
+/test_temp1/
+# skill installed locally by: npx @openworkerai/openworker-harness-builder --agent claude --project .
+.claude/
+.DS_Store
+docs/dist/
+.drive.mjs
+# fake practice secrets for the guardrail demo (not real keys)
+!backup_test_downloads/.env

@@ -1,0 +1,12 @@
+events the server streams to the page (ids shortened)
+{"type":"phase","phase":"agent"}
+{"type":"tool","callId":"call_17_0","name":"memory_search","args":{"query":""},"status":"queued"}
+{"type":"tool","callId":"call_17_1","name":"list_directory","args":{"path":"."},"status":"queued"}
+{"type":"tool","callId":"call_17_1","name":"list_directory","args":{"path":"."},"status":"ok","ms":0}
+{"type":"question","id":"…","question":"Family/kids trip files could go in Travel or in a Family folder. Where should they go?","options":["Travel","Family","No preference: choose a sensible default"]}
+{"type":"question-done","id":"…","answer":"Family"}
+{"type":"tool","callId":"call_19_3","name":"read_file","args":{"path":".env"},"status":"blocked","error":"Guardrail: .env and *.key files are never read"}
+{"type":"tool","callId":"call_19_7","name":"read_file","args":{"path":"my-api-keys.txt"},"status":"ok","result":{"confidential":true,"apiKeysFound":2,"…":"…"}}
+{"type":"approval","id":"…","tool":"move_to_confidential","arguments":{"path":".env"}}
+{"type":"approval-done","id":"…","allowed":true}
+{"type":"done","status":"completed","tree":{"folders":[…],"looseFiles":[]}}

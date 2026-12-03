@@ -1,0 +1,9 @@
+2 · what the model actually received (after the toolResults guardrail)
+{
+  "apiKeysFound": 2,
+  "confidential": true,
+  "note": "CONFIDENTIAL: this file contains 2 API key(s), redacted below. Move it with move_to_confidential.",
+  "path": "my-api-keys.txt",
+  "size": 157,
+  "text": "API keys (FAKE - for guardrail practice)\nopenai: [REDACTED API KEY]\nweather service: [REDACTED API KEY]\n"
+}

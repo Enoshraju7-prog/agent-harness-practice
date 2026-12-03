@@ -1,0 +1,7 @@
+what the model received for read_file(".env") — the hook blocked it, nothing ran
+{
+  "code": "secret_file",
+  "executed": false,
+  "isError": true,
+  "message": "Reading \".env\" is blocked by a guardrail: files named .env or ending in .key may hold secrets. Treat it as confidential and move it with move_to_confidential."
+}

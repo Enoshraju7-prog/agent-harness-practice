@@ -1,0 +1,9 @@
+ask_user call (model → harness) and its result (after you click)
+// the model calls the built-in tool
+{ "question": "Family/kids trip files could go in Travel or in a Family folder. Where should they go?",
+  "options": ["Travel", "Family"] }
+
+// the run pauses with an interruption of kind "question"; the page shows the card;
+// you click "Family"; the server calls session.respond(pending, { answer: "Family" })
+// and the model receives:
+{ "answer": "Family" }

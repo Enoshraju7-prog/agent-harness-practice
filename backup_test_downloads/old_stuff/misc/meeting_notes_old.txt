@@ -1,0 +1,3 @@
+Meeting notes — Aug 2025
+Decided to move the sensor board to the STM32F4.
+Action: order 5 dev boards, update the pin map.

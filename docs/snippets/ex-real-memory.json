@@ -1,0 +1,7 @@
+the memory gpt-6-luna saved on a real run (row in assistant_memories)
+{
+  "id": "memory_d6fcd2387f5a40bb8d410507",
+  "revision": 1,
+  "summary": "Family trips with children go in Travel/.",
+  "content": "For family trips involving children, put the trip file in Travel/ to keep travel documents together. Question: Should family_trip_goa_kids.md go in Travel/ or Kids/? Chosen: Travel/ (keep trip documents together). Apply this to family-trip files with children."
+}

@@ -1,0 +1,8 @@
+the model asks for a tool (one step can hold many calls)
+{
+  "tool_calls": [
+    { "function": { "name": "files__read_file", "arguments": "{\"path\":\"my-api-keys.txt\"}" } },
+    { "function": { "name": "files__read_file", "arguments": "{\"path\":\".env\"}" } },
+    { "function": { "name": "files__create_directory", "arguments": "{\"path\":\"Family\"}" } }
+  ]
+}

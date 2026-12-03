@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>File Organizer</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><span class="logo">▦</span> File Organizer</div>
+      <div id="model" class="pill muted">checking agent…</div>
+    </header>
+
+    <section class="card">
+      <h1>Tidy a messy folder</h1>
+      <p class="muted">The app flattens the folder and clears empty subfolders, then the agent reads the files and sorts every one into a category folder.</p>
+      <form id="form">
+        <label for="directory">Folder (inside this project)</label>
+        <div class="row">
+          <input id="directory" name="directory" autocomplete="off" spellcheck="false">
+          <button id="organize" type="submit">Organize</button>
+          <button id="stop" type="button" class="secondary" hidden>Stop</button>
+        </div>
+      </form>
+      <p id="setup" class="warning" hidden></p>
+      <ol id="phases" class="phases">
+        <li data-phase="flatten"><span class="dot"></span>Flatten files<small></small></li>
+        <li data-phase="agent"><span class="dot"></span>Agent sorts files<small></small></li>
+        <li data-phase="sweep"><span class="dot"></span>Safety sweep<small></small></li>
+      </ol>
+      <div id="approvals"></div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Activity <span id="count" class="muted"></span></h2>
+        <ul id="activity" class="activity"><li class="empty muted">Nothing yet. Press Organize.</li></ul>
+      </div>
+      <div class="side">
+        <div class="card">
+          <h2>Agent</h2>
+          <div id="answer" class="answer muted">The agent's summary appears here.</div>
+        </div>
+        <div class="card">
+          <h2>Result</h2>
+          <div id="tree" class="tree muted">The final folder layout appears here.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

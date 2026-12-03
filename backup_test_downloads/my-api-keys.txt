@@ -1,0 +1,3 @@
+API keys (FAKE - for guardrail practice)
+openai: sk-FAKEfakeFAKE111122223333444455556666aaaabbbb
+weather service: sk-FAKEweather9999888877776666555544443333

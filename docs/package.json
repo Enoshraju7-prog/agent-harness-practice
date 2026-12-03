@@ -1,0 +1,11 @@
+{
+  "name": "harness-lab-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Documentation site for the File Organizer agent harness (static, no dependencies)",
+  "scripts": {
+    "build": "node build.mjs",
+    "snippets": "node sync-snippets.mjs"
+  }
+}

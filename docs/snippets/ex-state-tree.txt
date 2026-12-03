@@ -1,0 +1,14 @@
+.openworker-state/  (created by Harness.start, never committed)
+.openworker-state/
+├── runtime.sqlite3            # sessions, turns, events, approvals, memories
+│     └── table assistant_memories   (scope, data JSON)
+├── runtime.sqlite3-wal / -shm # SQLite write-ahead log
+├── sdk-agents.sqlite          # registered agent definitions
+├── model-connections.sqlite   # provider config (keys stay in memory: storage 'memory')
+├── agents/
+│   ├── file-organizer-v1-openai-gpt-6-luna/   # v1: the harness
+│   ├── file-organizer-v2-openai-gpt-6-luna/   # v2: + guardrails
+│   └── file-organizer-v3-openai-gpt-6-luna/   # v3: + memory
+│         └── tools.json …
+├── profiles/ …                # one per agent version
+└── runtime.lock

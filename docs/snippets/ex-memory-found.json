@@ -1,0 +1,11 @@
+memory_search("") on the next run (another folder)
+{
+  "memories": [{
+    "id": "memory_972aa1c9d054e6a4e1568484",
+    "revision": 1,
+    "summary": "Kids and family trip files go in Family",
+    "excerpt": "Q: Where should family/kids trip files go? A: Family",
+    "updated_at": 1796313802
+  }],
+  "source": "agent_memory"
+}

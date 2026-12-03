@@ -1,0 +1,4 @@
+STM32 GPIO notes
+Enable the port clock first: RCC->AHB1ENR |= RCC_AHB1ENR_GPIOAEN;
+MODER: 00 input, 01 output, 10 alternate function, 11 analog.
+Use BSRR for atomic set/reset instead of writing ODR directly.

@@ -1,0 +1,3 @@
+.env (never committed)
+OPENAI_API_KEY=sk-...        # yours, pasted by hand
+MODEL_ID=gpt-6-luna

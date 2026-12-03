@@ -1,0 +1,5 @@
+{
+  "app_name": "weather-logger",
+  "sample_interval_sec": 60,
+  "output_file": "sensor_data.csv"
+}

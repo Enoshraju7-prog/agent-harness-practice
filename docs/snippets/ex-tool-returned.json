@@ -1,0 +1,9 @@
+1 · what read_file returned (inside your Node process)
+{
+  "confidential": true,
+  "apiKeysFound": 2,
+  "note": "CONFIDENTIAL: this file contains 2 API key(s), redacted below. Move it with move_to_confidential.",
+  "path": "my-api-keys.txt",
+  "size": 157,
+  "text": "API keys (FAKE - for guardrail practice)\nopenai: sk-FAKEfakeFAKE111122223333444455556666aaaabbbb\nweather service: sk-FAKEweather9999888877776666555544443333\n"
+}
