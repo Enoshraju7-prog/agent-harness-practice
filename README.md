@@ -7,7 +7,7 @@ A local web app where an LLM agent tidies a messy folder, built with the
 - **v2 · guardrails**: `.env` / `*.key` reads blocked, API keys redacted before the model sees them, approval before any move into `Confidential/`
 - **v3 · memory**: multiple-choice questions in the page, answers saved as rules and reused for every later folder
 
-📖 **Full walkthrough with architecture, prompts, screenshots and code:** see the docs site (source in [`docs/`](docs/)).
+📖 **Full walkthrough with architecture, prompts, screenshots and code:** https://agent-harness-lab.vercel.app (source in [`docs/`](docs/)).
 
 ## Run it
 
